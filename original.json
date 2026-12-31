@@ -170251,7 +170251,60 @@
       }
     },
     "evolveFormula": {
-      "input": [],
+      "input": [
+        {
+          "id": 2391,
+          "input": {
+            "type": "equipment",
+            "id": 1523,
+            "img": "4236",
+            "name": "妙音天女"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 50042,
+            "img": "50042",
+            "name": "灵姬美音天"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9480,
+              "img": "3272",
+              "name": "幻惑者的凝望",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9339,
+              "img": "1717",
+              "name": "悖心者的烙印",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9340,
+              "img": "1718",
+              "name": "遥远的金色回忆",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9687,
+              "img": "9687",
+              "name": "崩坏之羽",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9687,
+              "img": "9687",
+              "name": "崩坏之羽",
+              "num": 1
+            }
+          ]
+        }
+      ],
       "output": [
         {
           "id": 1891,
@@ -466528,6 +466581,1006 @@
   },
   {
     "type": "weapon",
+    "baseType": "霰弹-多头",
+    "uid": 21201,
+    "id": 21201,
+    "title": "凤引云音",
+    "img": "21201",
+    "desc": "唯一装备，带多件无效哟~",
+    "rarity": 5,
+    "cost": 15,
+    "maxlv": 50,
+    "seriesId": 33,
+    "seriesText": "华夏",
+    "damageType": "physic",
+    "damageBase": 576,
+    "damageAdd": 18.816,
+    "damageMaxLv": 1497,
+    "ammoBase": 30,
+    "ammoAdd": 0,
+    "ammoMaxLv": 30,
+    "fireRateBase": 1.7,
+    "fireRateAdd": 0,
+    "fireRateMaxLv": 1.7,
+    "countDownTimeBase": 0,
+    "countDownTimeAdd": 0,
+    "countDownTimeMaxLv": 0,
+    "hpBase": 0,
+    "hpAdd": 0,
+    "hpMaxLv": 0,
+    "criticalRate": 0.05,
+    "multiShootLineNum": 7,
+    "limitedNumber": 0,
+    "posterId": 1222,
+    "posters": [
+      {
+        "id": 1222,
+        "figure": "2222",
+        "type": 2,
+        "name": "看板No.2222 Name",
+        "desc": "短介绍",
+        "talklist": [
+          "喵喵喵1",
+          "喵喵喵2",
+          "喵喵喵3",
+          "喵喵喵4",
+          "喵喵喵5",
+          "喵喵喵6"
+        ],
+        "height": "???cm",
+        "weight": "体重",
+        "threesize": "??/??/??",
+        "birthday": "??/??",
+        "hobby": "趣味"
+      }
+    ],
+    "skills": [
+      {
+        "title": "凤吟留云",
+        "damageType": "none",
+        "desc": "攻击时，首个被弹头命中的敌人进入[牵制]状态，降低17.85(+0.35每级/+2每破)%移速，持续10秒；该武器对处于[牵制]状态的敌人造成的伤害提升102(+2每级/+20每破)%",
+        "alb": 0,
+        "maxLvDesc": "攻击时，首个被弹头命中的敌人进入[牵制]状态，降低35(55)%移速，持续10秒；该武器对处于[牵制]状态的敌人造成的伤害提升200(400)%"
+      },
+      {
+        "title": "百籁朝凤",
+        "damageType": "none",
+        "desc": "该武器弹道数额外超过3条时，每超过1条提升10.2(+0.2每级/+1每破)%攻击力，增加10.2(+0.2每级/+1每破)%暴击率，上限计算10条，达到上限时，弹头可以穿透敌人；向处于[牵制]状态的敌人射击时，将其半径500码范围内的敌人牵引至该敌人处，冷却1秒",
+        "alb": 0,
+        "maxLvDesc": "该武器弹道数额外超过3条时，每超过1条提升20(30)%攻击力，增加20(30)%暴击率，上限计算10条，达到上限时，弹头可以穿透敌人；向处于[牵制]状态的敌人射击时，将其半径500码范围内的敌人牵引至该敌人处，冷却1秒"
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 21201,
+        "title": "凤引云音",
+        "rarity": 5,
+        "img": "21201"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [
+        {
+          "id": 2385,
+          "input": {
+            "type": "equipment",
+            "id": 21201,
+            "img": "21201",
+            "name": "凤引云音"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 21202,
+            "img": "21202",
+            "name": "凤引云音"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ],
+      "output": []
+    },
+    "skins": []
+  },
+  {
+    "type": "weapon",
+    "baseType": "霰弹-多头",
+    "uid": 21202,
+    "id": 21202,
+    "title": "凤引云音",
+    "img": "21202",
+    "desc": "唯一装备，带多件无效哟~",
+    "rarity": 6,
+    "cost": 20,
+    "maxlv": 99,
+    "seriesId": 33,
+    "seriesText": "华夏",
+    "damageType": "physic",
+    "damageBase": 1288,
+    "damageAdd": 11.898,
+    "damageMaxLv": 2454,
+    "ammoBase": 30,
+    "ammoAdd": 0,
+    "ammoMaxLv": 30,
+    "fireRateBase": 1.7,
+    "fireRateAdd": 0,
+    "fireRateMaxLv": 1.7,
+    "countDownTimeBase": 0,
+    "countDownTimeAdd": 0,
+    "countDownTimeMaxLv": 0,
+    "hpBase": 0,
+    "hpAdd": 0,
+    "hpMaxLv": 0,
+    "criticalRate": 0.05,
+    "multiShootLineNum": 7,
+    "limitedNumber": 0,
+    "posterId": 1222,
+    "posters": [
+      {
+        "id": 1222,
+        "figure": "2222",
+        "type": 2,
+        "name": "看板No.2222 Name",
+        "desc": "短介绍",
+        "talklist": [
+          "喵喵喵1",
+          "喵喵喵2",
+          "喵喵喵3",
+          "喵喵喵4",
+          "喵喵喵5",
+          "喵喵喵6"
+        ],
+        "height": "???cm",
+        "weight": "体重",
+        "threesize": "??/??/??",
+        "birthday": "??/??",
+        "hobby": "趣味"
+      }
+    ],
+    "skills": [
+      {
+        "title": "凤吟留云",
+        "damageType": "none",
+        "desc": "攻击时，首个被弹头命中的敌人进入[牵制]状态，降低35.7(+0.35每级/+2每破)%移速，持续10秒；该武器对处于[牵制]状态的敌人造成的伤害提升204(+2每级/+20每破)%",
+        "alb": 0,
+        "maxLvDesc": "攻击时，首个被弹头命中的敌人进入[牵制]状态，降低70(90)%移速，持续10秒；该武器对处于[牵制]状态的敌人造成的伤害提升400(600)%"
+      },
+      {
+        "title": "百籁朝凤",
+        "damageType": "none",
+        "desc": "该武器弹道数额外超过3条时，每超过1条提升20.4(+0.2每级/+1每破)%攻击力，增加20.4(+0.2每级/+1每破)%暴击率，上限计算10条，达到上限时，弹头可以穿透敌人；向处于[牵制]状态的敌人射击时，将其半径500码范围内的敌人牵引至该敌人处，冷却1秒",
+        "alb": 0,
+        "maxLvDesc": "该武器弹道数额外超过3条时，每超过1条提升40(50)%攻击力，增加40(50)%暴击率，上限计算10条，达到上限时，弹头可以穿透敌人；向处于[牵制]状态的敌人射击时，将其半径500码范围内的敌人牵引至该敌人处，冷却1秒"
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 21201,
+        "title": "凤引云音",
+        "rarity": 5,
+        "img": "21201"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [],
+      "output": [
+        {
+          "id": 2385,
+          "input": {
+            "type": "equipment",
+            "id": 21201,
+            "img": "21201",
+            "name": "凤引云音"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 21202,
+            "img": "21202",
+            "name": "凤引云音"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ]
+    },
+    "skins": []
+  },
+  {
+    "type": "weapon",
+    "baseType": "近战-刀剑",
+    "uid": 21203,
+    "id": 21203,
+    "title": "极意厨刀",
+    "img": "21203",
+    "desc": "唯一装备，带多件无效哟~",
+    "rarity": 5,
+    "cost": 15,
+    "maxlv": 50,
+    "seriesId": 11,
+    "seriesText": "角色",
+    "damageType": "fire",
+    "damageBase": 667,
+    "damageAdd": 21.776,
+    "damageMaxLv": 1734,
+    "ammoBase": -1,
+    "ammoAdd": 0,
+    "ammoMaxLv": -1,
+    "fireRateBase": 3.3,
+    "fireRateAdd": 0,
+    "fireRateMaxLv": 3.3,
+    "countDownTimeBase": 0,
+    "countDownTimeAdd": 0,
+    "countDownTimeMaxLv": 0,
+    "hpBase": 0,
+    "hpAdd": 0,
+    "hpMaxLv": 0,
+    "criticalRate": 0.05,
+    "multiShootLineNum": 0,
+    "limitedNumber": 0,
+    "posterId": 1252,
+    "posters": [
+      {
+        "id": 1252,
+        "figure": "2252",
+        "type": 1,
+        "name": "暗光·极意点心师",
+        "desc": "在长空市美食节，暗光代表崩坏学园，担任极意点心铺的临时店长。#n因为迦娜的刁难，她不得不抛下所有事务，进行两周彻彻底底的厨艺训练以及自制美食品鉴。如今，她已经是一名厨艺过关的料理人了。#n擅长的美食品类是点心。",
+        "talklist": [
+          "这是我身为厨师，为了生存下来的挣扎！",
+          "极致的美味也可以是武器。我在电视上见过有些人吃到美食后脸红心跳、兴奋不已，甚至失去抵抗能力。",
+          "为什么我的点心打开时，没有冒出金色的光芒……？一定是因为，我的厨艺还不够好。",
+          "神州的历史，还有神州料理，真是深不可测。受教了。",
+          "小心美食研究部，她们吃到难吃的食物时，内心的道德枷锁会以指数级的速度瓦解。"
+        ],
+        "height": "160cm",
+        "weight": "59公斤",
+        "threesize": "83/63/92",
+        "birthday": "12/31",
+        "hobby": "美食节"
+      }
+    ],
+    "skills": [
+      {
+        "title": "核心刀法·拍",
+        "damageType": "physic",
+        "desc": "按住持续攻击，对半径500码范围内的目标造成100%武器攻击力的伤害，每秒增加该武器51(+1每级/+5每破)%伤害和20%攻击范围，上限计算5秒",
+        "alb": 0,
+        "maxLvDesc": "按住持续攻击，对半径500码范围内的目标造成100%武器攻击力的伤害，每秒增加该武器100(150)%伤害和20%攻击范围，上限计算5秒"
+      },
+      {
+        "title": "辅助刀法·砸",
+        "damageType": "none",
+        "desc": "攻击范围内每有一名敌人，增加10.2(+0.2每级/+1每破)%该武器暴击率，上限增加102(+2每级/+10每破)%；攻击范围达到最大时，持续牵引半径700码范围内的敌人",
+        "alb": 0,
+        "maxLvDesc": "攻击范围内每有一名敌人，增加20(30)%该武器暴击率，上限增加200(300)%；攻击范围达到最大时，持续牵引半径700码范围内的敌人"
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 21203,
+        "title": "极意厨刀",
+        "rarity": 5,
+        "img": "21203"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [
+        {
+          "id": 2386,
+          "input": {
+            "type": "equipment",
+            "id": 21203,
+            "img": "21203",
+            "name": "极意厨刀"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 21204,
+            "img": "21204",
+            "name": "极意厨刀"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ],
+      "output": []
+    },
+    "skins": []
+  },
+  {
+    "type": "weapon",
+    "baseType": "近战-刀剑",
+    "uid": 21204,
+    "id": 21204,
+    "title": "极意厨刀",
+    "img": "21204",
+    "desc": "唯一装备，带多件无效哟~",
+    "rarity": 6,
+    "cost": 20,
+    "maxlv": 99,
+    "seriesId": 11,
+    "seriesText": "角色",
+    "damageType": "fire",
+    "damageBase": 1491,
+    "damageAdd": 13.776,
+    "damageMaxLv": 2841,
+    "ammoBase": -1,
+    "ammoAdd": 0,
+    "ammoMaxLv": -1,
+    "fireRateBase": 3.3,
+    "fireRateAdd": 0,
+    "fireRateMaxLv": 3.3,
+    "countDownTimeBase": 0,
+    "countDownTimeAdd": 0,
+    "countDownTimeMaxLv": 0,
+    "hpBase": 0,
+    "hpAdd": 0,
+    "hpMaxLv": 0,
+    "criticalRate": 0.05,
+    "multiShootLineNum": 0,
+    "limitedNumber": 0,
+    "posterId": 1252,
+    "posters": [
+      {
+        "id": 1252,
+        "figure": "2252",
+        "type": 1,
+        "name": "暗光·极意点心师",
+        "desc": "在长空市美食节，暗光代表崩坏学园，担任极意点心铺的临时店长。#n因为迦娜的刁难，她不得不抛下所有事务，进行两周彻彻底底的厨艺训练以及自制美食品鉴。如今，她已经是一名厨艺过关的料理人了。#n擅长的美食品类是点心。",
+        "talklist": [
+          "这是我身为厨师，为了生存下来的挣扎！",
+          "极致的美味也可以是武器。我在电视上见过有些人吃到美食后脸红心跳、兴奋不已，甚至失去抵抗能力。",
+          "为什么我的点心打开时，没有冒出金色的光芒……？一定是因为，我的厨艺还不够好。",
+          "神州的历史，还有神州料理，真是深不可测。受教了。",
+          "小心美食研究部，她们吃到难吃的食物时，内心的道德枷锁会以指数级的速度瓦解。"
+        ],
+        "height": "160cm",
+        "weight": "59公斤",
+        "threesize": "83/63/92",
+        "birthday": "12/31",
+        "hobby": "美食节"
+      }
+    ],
+    "skills": [
+      {
+        "title": "核心刀法·拍",
+        "damageType": "physic",
+        "desc": "按住持续攻击，对半径500码范围内的目标造成100%武器攻击力的伤害，每秒增加该武器102(+1每级/+5每破)%伤害和20%攻击范围，上限计算5秒",
+        "alb": 0,
+        "maxLvDesc": "按住持续攻击，对半径500码范围内的目标造成100%武器攻击力的伤害，每秒增加该武器200(250)%伤害和20%攻击范围，上限计算5秒"
+      },
+      {
+        "title": "辅助刀法·砸",
+        "damageType": "none",
+        "desc": "攻击范围内每有一名敌人，增加20.4(+0.2每级/+1每破)%该武器暴击率，上限增加204(+2每级/+10每破)%；攻击范围达到最大时，持续牵引半径700码范围内的敌人",
+        "alb": 0,
+        "maxLvDesc": "攻击范围内每有一名敌人，增加40(50)%该武器暴击率，上限增加400(500)%；攻击范围达到最大时，持续牵引半径700码范围内的敌人"
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 21203,
+        "title": "极意厨刀",
+        "rarity": 5,
+        "img": "21203"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [],
+      "output": [
+        {
+          "id": 2386,
+          "input": {
+            "type": "equipment",
+            "id": 21203,
+            "img": "21203",
+            "name": "极意厨刀"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 21204,
+            "img": "21204",
+            "name": "极意厨刀"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ]
+    },
+    "skins": []
+  },
+  {
+    "type": "weapon",
+    "baseType": "喷雾-激活",
+    "uid": 21205,
+    "id": 21205,
+    "title": "莱茵的清算",
+    "img": "21205",
+    "desc": "唯一装备，带多件无效哟~",
+    "rarity": 5,
+    "cost": 15,
+    "maxlv": 50,
+    "seriesId": 2,
+    "seriesText": "北欧",
+    "damageType": "none",
+    "damageBase": 0,
+    "damageAdd": 0,
+    "damageMaxLv": 0,
+    "ammoBase": 200,
+    "ammoAdd": 0,
+    "ammoMaxLv": 200,
+    "fireRateBase": 10,
+    "fireRateAdd": 0,
+    "fireRateMaxLv": 10,
+    "countDownTimeBase": 0,
+    "countDownTimeAdd": 0,
+    "countDownTimeMaxLv": 0,
+    "hpBase": 0,
+    "hpAdd": 0,
+    "hpMaxLv": 0,
+    "criticalRate": 0.05,
+    "multiShootLineNum": 0,
+    "limitedNumber": 0,
+    "posterId": 1211,
+    "posters": [
+      {
+        "id": 1211,
+        "figure": "2211",
+        "type": 2,
+        "name": "戴因斯莱夫·清算时刻",
+        "desc": "多年以后，所向披靡的戴因斯莱夫海军上将和她麾下的水手们，只要出海，便一定有海盗被他们无情剿灭。",
+        "talklist": [
+          "我是新上任的戴因斯莱夫海军上将，从今天起，这片大海上的海盗悬赏令，全部由我来结清。",
+          "水手，你的毅力还不够！不经历暴风雨的船，永远追不上敌人！",
+          "海盗说，我是最差劲的海军上将，真不错，至少听说过我。让他们尝尝被最差劲的海军上将清算的滋味吧！",
+          "我或许无法成为你的利刃，当我可以为你扬帆起航，为你挥起剑舞。",
+          "海盗偷了我们的酒！扯满风帆！用船从他们的岛上碾过去！",
+          "唉，躲避台风、避开礁石、绕开禁区，航线还真是复杂，永远也无法像一条直线一样，抵达终点。"
+        ],
+        "height": "173cm",
+        "weight": "56公斤",
+        "threesize": "88/65/94",
+        "birthday": "10/22",
+        "hobby": "海盗悬赏令，酒"
+      }
+    ],
+    "skills": [
+      {
+        "title": "荣誉之刃",
+        "damageType": "none",
+        "desc": "激活时，每秒消耗5枚该武器弹药，提升角色127.5(+2.5每级/+10每破)%攻击力，提升38.25(+0.75每级/+5每破)%单兵火箭类武器弹头造成的伤害，提升100%伤害半径",
+        "alb": 0,
+        "maxLvDesc": "激活时，每秒消耗5枚该武器弹药，提升角色250(350)%攻击力，提升75(125)%单兵火箭类武器弹头造成的伤害，提升100%伤害半径"
+      },
+      {
+        "title": "血染归鞘",
+        "damageType": "none",
+        "desc": "取消激活时，销毁场上所有弹头，每销毁一枚弹头，回复10%全武器弹药，提升7.65(+0.15每级/+2每破)%全伤害，上限计算10层，持续15秒",
+        "alb": 0,
+        "maxLvDesc": "取消激活时，销毁场上所有弹头，每销毁一枚弹头，回复10%全武器弹药，提升15(35)%全伤害，上限计算10层，持续15秒"
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 21205,
+        "title": "莱茵的清算",
+        "rarity": 5,
+        "img": "21205"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [
+        {
+          "id": 2387,
+          "input": {
+            "type": "equipment",
+            "id": 21205,
+            "img": "21205",
+            "name": "莱茵的清算"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 21206,
+            "img": "21206",
+            "name": "莱茵的清算"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ],
+      "output": []
+    },
+    "skins": []
+  },
+  {
+    "type": "weapon",
+    "baseType": "喷雾-激活",
+    "uid": 21206,
+    "id": 21206,
+    "title": "莱茵的清算",
+    "img": "21206",
+    "desc": "唯一装备，带多件无效哟~",
+    "rarity": 6,
+    "cost": 20,
+    "maxlv": 99,
+    "seriesId": 2,
+    "seriesText": "北欧",
+    "damageType": "none",
+    "damageBase": 0,
+    "damageAdd": 0,
+    "damageMaxLv": 0,
+    "ammoBase": 200,
+    "ammoAdd": 0,
+    "ammoMaxLv": 200,
+    "fireRateBase": 10,
+    "fireRateAdd": 0,
+    "fireRateMaxLv": 10,
+    "countDownTimeBase": 0,
+    "countDownTimeAdd": 0,
+    "countDownTimeMaxLv": 0,
+    "hpBase": 0,
+    "hpAdd": 0,
+    "hpMaxLv": 0,
+    "criticalRate": 0.05,
+    "multiShootLineNum": 0,
+    "limitedNumber": 0,
+    "posterId": 1211,
+    "posters": [
+      {
+        "id": 1211,
+        "figure": "2211",
+        "type": 2,
+        "name": "戴因斯莱夫·清算时刻",
+        "desc": "多年以后，所向披靡的戴因斯莱夫海军上将和她麾下的水手们，只要出海，便一定有海盗被他们无情剿灭。",
+        "talklist": [
+          "我是新上任的戴因斯莱夫海军上将，从今天起，这片大海上的海盗悬赏令，全部由我来结清。",
+          "水手，你的毅力还不够！不经历暴风雨的船，永远追不上敌人！",
+          "海盗说，我是最差劲的海军上将，真不错，至少听说过我。让他们尝尝被最差劲的海军上将清算的滋味吧！",
+          "我或许无法成为你的利刃，当我可以为你扬帆起航，为你挥起剑舞。",
+          "海盗偷了我们的酒！扯满风帆！用船从他们的岛上碾过去！",
+          "唉，躲避台风、避开礁石、绕开禁区，航线还真是复杂，永远也无法像一条直线一样，抵达终点。"
+        ],
+        "height": "173cm",
+        "weight": "56公斤",
+        "threesize": "88/65/94",
+        "birthday": "10/22",
+        "hobby": "海盗悬赏令，酒"
+      }
+    ],
+    "skills": [
+      {
+        "title": "荣誉之刃",
+        "damageType": "none",
+        "desc": "激活时，每秒消耗5枚该武器弹药，提升角色255(+2.5每级/+10每破)%攻击力，提升76.5(+0.75每级/+5每破)%单兵火箭类武器弹头造成的伤害，提升100%伤害半径",
+        "alb": 0,
+        "maxLvDesc": "激活时，每秒消耗5枚该武器弹药，提升角色500(600)%攻击力，提升150(200)%单兵火箭类武器弹头造成的伤害，提升100%伤害半径"
+      },
+      {
+        "title": "血染归鞘",
+        "damageType": "none",
+        "desc": "取消激活时，销毁场上所有弹头，每销毁一枚弹头，回复10%全武器弹药，提升15.3(+0.15每级/+2每破)%全伤害，上限计算10层，持续15秒",
+        "alb": 0,
+        "maxLvDesc": "取消激活时，销毁场上所有弹头，每销毁一枚弹头，回复10%全武器弹药，提升30(50)%全伤害，上限计算10层，持续15秒"
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 21205,
+        "title": "莱茵的清算",
+        "rarity": 5,
+        "img": "21205"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [],
+      "output": [
+        {
+          "id": 2387,
+          "input": {
+            "type": "equipment",
+            "id": 21205,
+            "img": "21205",
+            "name": "莱茵的清算"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 21206,
+            "img": "21206",
+            "name": "莱茵的清算"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ]
+    },
+    "skins": []
+  },
+  {
+    "type": "weapon",
     "baseType": "近战-刀剑",
     "uid": 28021,
     "id": 0,
@@ -508792,6 +509845,632 @@
   },
   {
     "type": "passiveSkill",
+    "uid": 40349,
+    "id": 40349,
+    "title": "摸鱼女仆之证",
+    "img": "40349",
+    "desc": "唯一装备，带多件无效哟~",
+    "rarity": 5,
+    "cost": 13,
+    "maxlv": 50,
+    "seriesId": 11,
+    "seriesText": "角色",
+    "posterId": 1253,
+    "posters": [
+      {
+        "id": 1253,
+        "figure": "2253",
+        "type": 1,
+        "name": "巫静妃·摸鱼女仆",
+        "desc": "在长空市美食节，巫静妃老师代表崩坏学园，担任乾坤咖啡厅的临时店长。#n因为迦娜的刁难，她不得不抛下所有事务，进行两周彻彻底底的厨艺摸鱼享乐（因为不用工作，所以是摸鱼享乐）。如今，她已经是一名厨艺过关、甚至有些杰出的料理人了。#n擅长的美食品类是甜品，也擅长变美味的魔法。",
+        "talklist": [
+          "如果不能美丽地做菜，那和死了无异。",
+          "美食节的观众还真狂热啊，倒也不是不能理解他们的心情，就是那种事不关己，看热闹不嫌事大的心情。",
+          "主人，女仆妃妃非常不高兴——咳咳，非常高兴为你服务。",
+          "原来九霄学园长还没出生时，长空市美食节就已经存在了，这种对待美食的认真态度，为师不讨厌哦？",
+          "带薪上班上课是一回事，带薪琢磨和工作无关的厨艺，就是另一回事了。"
+        ],
+        "height": "171cm",
+        "weight": "62公斤",
+        "threesize": "89/68/93",
+        "birthday": "11/15",
+        "hobby": "美食节"
+      }
+    ],
+    "skills": [
+      {
+        "title": "随便美味魔法",
+        "damageType": "none",
+        "desc": "每1秒清除自身和半径500码范围内敌人身上1种异常状态，清除自身或敌人的异常状态时，获得0.51(+0.01每级/+0.1每破)层#([凝冰铭刻])，冷却3秒；若未清除异常，且#([凝冰铭刻])少于10层时，获得1层#([凝冰铭刻])。",
+        "alb": 0,
+        "maxLvDesc": "每1秒清除自身和半径500码范围内敌人身上1种异常状态，清除自身或敌人的异常状态时，获得1(2)层#([凝冰铭刻])，冷却3秒；若未清除异常，且#([凝冰铭刻])少于10层时，获得1层#([凝冰铭刻])。",
+        "extra": [
+          {
+            "type": "affix",
+            "skill": {
+              "id": "9300008",
+              "title": "凝冰铭刻",
+              "desc": "角色拥有时，增加100%冰属性伤害"
+            }
+          }
+        ]
+      },
+      {
+        "title": "现场将就套餐",
+        "damageType": "none",
+        "desc": "持有#([凝冰铭刻])时，提升20.4(+0.4每级/+2每破)%冰属性武器攻击力，增加20.4(+0.4每级/+2每破)%冰属性伤害；成功清除自身异常状态时，免疫该种异常状态，提升20.4(+0.4每级/+2每破)%全伤害，持续5秒",
+        "alb": 0,
+        "maxLvDesc": "持有#([凝冰铭刻])时，提升40(60)%冰属性武器攻击力，增加40(60)%冰属性伤害；成功清除自身异常状态时，免疫该种异常状态，提升40(60)%全伤害，持续5秒",
+        "extra": [
+          {
+            "type": "affix",
+            "skill": {
+              "id": "9300008",
+              "title": "凝冰铭刻",
+              "desc": "角色拥有时，增加100%冰属性伤害"
+            }
+          }
+        ]
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 40349,
+        "title": "摸鱼女仆之证",
+        "rarity": 5,
+        "img": "40349"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [
+        {
+          "id": 2388,
+          "input": {
+            "type": "equipment",
+            "id": 40349,
+            "img": "40349",
+            "name": "摸鱼女仆之证"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 40350,
+            "img": "40350",
+            "name": "摸鱼女仆之证"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ],
+      "output": []
+    },
+    "skins": []
+  },
+  {
+    "type": "passiveSkill",
+    "uid": 40350,
+    "id": 40350,
+    "title": "摸鱼女仆之证",
+    "img": "40350",
+    "desc": "唯一装备，带多件无效哟~",
+    "rarity": 6,
+    "cost": 20,
+    "maxlv": 99,
+    "seriesId": 11,
+    "seriesText": "角色",
+    "posterId": 1253,
+    "posters": [
+      {
+        "id": 1253,
+        "figure": "2253",
+        "type": 1,
+        "name": "巫静妃·摸鱼女仆",
+        "desc": "在长空市美食节，巫静妃老师代表崩坏学园，担任乾坤咖啡厅的临时店长。#n因为迦娜的刁难，她不得不抛下所有事务，进行两周彻彻底底的厨艺摸鱼享乐（因为不用工作，所以是摸鱼享乐）。如今，她已经是一名厨艺过关、甚至有些杰出的料理人了。#n擅长的美食品类是甜品，也擅长变美味的魔法。",
+        "talklist": [
+          "如果不能美丽地做菜，那和死了无异。",
+          "美食节的观众还真狂热啊，倒也不是不能理解他们的心情，就是那种事不关己，看热闹不嫌事大的心情。",
+          "主人，女仆妃妃非常不高兴——咳咳，非常高兴为你服务。",
+          "原来九霄学园长还没出生时，长空市美食节就已经存在了，这种对待美食的认真态度，为师不讨厌哦？",
+          "带薪上班上课是一回事，带薪琢磨和工作无关的厨艺，就是另一回事了。"
+        ],
+        "height": "171cm",
+        "weight": "62公斤",
+        "threesize": "89/68/93",
+        "birthday": "11/15",
+        "hobby": "美食节"
+      }
+    ],
+    "skills": [
+      {
+        "title": "随便美味魔法",
+        "damageType": "none",
+        "desc": "每1秒清除自身和半径500码范围内敌人身上1种异常状态，清除自身或敌人的异常状态时，获得1.02(+0.01每级/+0.1每破)层#([凝冰铭刻])，冷却3秒；若未清除异常，且#([凝冰铭刻])少于10层时，获得1层#([凝冰铭刻])。",
+        "alb": 0,
+        "maxLvDesc": "每1秒清除自身和半径500码范围内敌人身上1种异常状态，清除自身或敌人的异常状态时，获得2(3)层#([凝冰铭刻])，冷却3秒；若未清除异常，且#([凝冰铭刻])少于10层时，获得1层#([凝冰铭刻])。",
+        "extra": [
+          {
+            "type": "affix",
+            "skill": {
+              "id": "9300008",
+              "title": "凝冰铭刻",
+              "desc": "角色拥有时，增加100%冰属性伤害"
+            }
+          }
+        ]
+      },
+      {
+        "title": "现场将就套餐",
+        "damageType": "none",
+        "desc": "持有#([凝冰铭刻])时，提升40.8(+0.4每级/+2每破)%冰属性武器攻击力，增加40.8(+0.4每级/+2每破)%冰属性伤害；成功清除自身异常状态时，免疫该种异常状态，提升40.8(+0.4每级/+2每破)%全伤害，持续5秒",
+        "alb": 0,
+        "maxLvDesc": "持有#([凝冰铭刻])时，提升80(100)%冰属性武器攻击力，增加80(100)%冰属性伤害；成功清除自身异常状态时，免疫该种异常状态，提升80(100)%全伤害，持续5秒",
+        "extra": [
+          {
+            "type": "affix",
+            "skill": {
+              "id": "9300008",
+              "title": "凝冰铭刻",
+              "desc": "角色拥有时，增加100%冰属性伤害"
+            }
+          }
+        ]
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 40349,
+        "title": "摸鱼女仆之证",
+        "rarity": 5,
+        "img": "40349"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [],
+      "output": [
+        {
+          "id": 2388,
+          "input": {
+            "type": "equipment",
+            "id": 40349,
+            "img": "40349",
+            "name": "摸鱼女仆之证"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 40350,
+            "img": "40350",
+            "name": "摸鱼女仆之证"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ]
+    },
+    "skins": []
+  },
+  {
+    "type": "passiveSkill",
+    "uid": 40351,
+    "id": 40351,
+    "title": "反弦惊鸿",
+    "img": "40351",
+    "desc": "唯一装备，带多件无效哟~",
+    "rarity": 5,
+    "cost": 13,
+    "maxlv": 50,
+    "seriesId": 33,
+    "seriesText": "华夏",
+    "posterId": 1221,
+    "posters": [
+      {
+        "id": 1221,
+        "figure": "2221",
+        "type": 2,
+        "name": "看板No.2221 Name",
+        "desc": "短介绍",
+        "talklist": [
+          "喵喵喵1",
+          "喵喵喵2",
+          "喵喵喵3",
+          "喵喵喵4",
+          "喵喵喵5",
+          "喵喵喵6"
+        ],
+        "height": "???cm",
+        "weight": "体重",
+        "threesize": "??/??/??",
+        "birthday": "??/??",
+        "hobby": "趣味"
+      }
+    ],
+    "skills": [
+      {
+        "title": "反拨连珠",
+        "damageType": "none",
+        "desc": "霰弹类武器至少3枚弹头命中同一目标时，增加10.2(+0.2每级/+1每破)%霰弹类武器暴击率，增加300%霰弹类武器暴击伤害，持续8秒，上限计算5层；霰弹类武器同时命中至少3个目标时，提升10.2(+0.2每级/+1每破)%该武器造成的伤害和5.1(+0.1每级/+0.5每破)%攻速，持续8秒，上限计算5层",
+        "alb": 0,
+        "maxLvDesc": "霰弹类武器至少3枚弹头命中同一目标时，增加20(30)%霰弹类武器暴击率，增加300%霰弹类武器暴击伤害，持续8秒，上限计算5层；霰弹类武器同时命中至少3个目标时，提升20(30)%该武器造成的伤害和10(15)%攻速，持续8秒，上限计算5层"
+      },
+      {
+        "title": "惊鸿回雪",
+        "damageType": "none",
+        "desc": "触发一技能任意效果时充能1层能抵挡一次攻击的屏障，冷却1秒，最多充能5层，达到满层时，提升51(+1每级/+5每破)%全伤害和20.4(+0.4每级/+2每破)%移速",
+        "alb": 0,
+        "maxLvDesc": "触发一技能任意效果时充能1层能抵挡一次攻击的屏障，冷却1秒，最多充能5层，达到满层时，提升100(150)%全伤害和40(60)%移速"
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 40351,
+        "title": "反弦惊鸿",
+        "rarity": 5,
+        "img": "40351"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [
+        {
+          "id": 2389,
+          "input": {
+            "type": "equipment",
+            "id": 40351,
+            "img": "40351",
+            "name": "反弦惊鸿"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 40352,
+            "img": "40352",
+            "name": "反弦惊鸿"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ],
+      "output": []
+    },
+    "skins": []
+  },
+  {
+    "type": "passiveSkill",
+    "uid": 40352,
+    "id": 40352,
+    "title": "反弦惊鸿",
+    "img": "40352",
+    "desc": "唯一装备，带多件无效哟~",
+    "rarity": 6,
+    "cost": 20,
+    "maxlv": 99,
+    "seriesId": 33,
+    "seriesText": "华夏",
+    "posterId": 1221,
+    "posters": [
+      {
+        "id": 1221,
+        "figure": "2221",
+        "type": 2,
+        "name": "看板No.2221 Name",
+        "desc": "短介绍",
+        "talklist": [
+          "喵喵喵1",
+          "喵喵喵2",
+          "喵喵喵3",
+          "喵喵喵4",
+          "喵喵喵5",
+          "喵喵喵6"
+        ],
+        "height": "???cm",
+        "weight": "体重",
+        "threesize": "??/??/??",
+        "birthday": "??/??",
+        "hobby": "趣味"
+      }
+    ],
+    "skills": [
+      {
+        "title": "反拨连珠",
+        "damageType": "none",
+        "desc": "霰弹类武器至少3枚弹头命中同一目标时，增加20.4(+0.2每级/+1每破)%霰弹类武器暴击率，增加300%霰弹类武器暴击伤害，持续8秒，上限计算5层；霰弹类武器同时命中至少3个目标时，提升20.4(+0.2每级/+1每破)%该武器造成的伤害和10.2(+0.1每级/+0.5每破)%攻速，持续8秒，上限计算5层",
+        "alb": 0,
+        "maxLvDesc": "霰弹类武器至少3枚弹头命中同一目标时，增加40(50)%霰弹类武器暴击率，增加300%霰弹类武器暴击伤害，持续8秒，上限计算5层；霰弹类武器同时命中至少3个目标时，提升40(50)%该武器造成的伤害和20(25)%攻速，持续8秒，上限计算5层"
+      },
+      {
+        "title": "惊鸿回雪",
+        "damageType": "none",
+        "desc": "触发一技能任意效果时充能1层能抵挡一次攻击的屏障，冷却1秒，最多充能5层，达到满层时，提升102(+1每级/+5每破)%全伤害和40.8(+0.4每级/+2每破)%移速",
+        "alb": 0,
+        "maxLvDesc": "触发一技能任意效果时充能1层能抵挡一次攻击的屏障，冷却1秒，最多充能5层，达到满层时，提升200(250)%全伤害和80(100)%移速"
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 40351,
+        "title": "反弦惊鸿",
+        "rarity": 5,
+        "img": "40351"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [],
+      "output": [
+        {
+          "id": 2389,
+          "input": {
+            "type": "equipment",
+            "id": 40351,
+            "img": "40351",
+            "name": "反弦惊鸿"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 40352,
+            "img": "40352",
+            "name": "反弦惊鸿"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ]
+    },
+    "skins": []
+  },
+  {
+    "type": "passiveSkill",
     "uid": 49260,
     "id": 0,
     "title": "空想星灵·双子α",
@@ -513509,6 +515188,66 @@
         "desc": "冰属性伤害提升，拥有#([凝冰铭刻])时提升全伤害",
         "alb": 0,
         "maxLvDesc": "冰属性伤害提升，拥有#([凝冰铭刻])时提升全伤害"
+      }
+    ],
+    "decompose": null,
+    "evolveFormula": {
+      "input": [],
+      "output": []
+    },
+    "skins": []
+  },
+  {
+    "type": "passiveSkill",
+    "uid": 49468,
+    "id": 0,
+    "title": "特殊Buff#LU_135_1",
+    "img": "0",
+    "desc": "特殊活动定制装备",
+    "rarity": 5,
+    "cost": 50,
+    "maxlv": 99,
+    "seriesId": 0,
+    "seriesText": "无",
+    "posterId": 0,
+    "posters": [],
+    "skills": [
+      {
+        "title": "[未知技能名]",
+        "damageType": "none",
+        "desc": "角色附近存在敌人时，暴击率和全伤害提升",
+        "alb": 0,
+        "maxLvDesc": "角色附近存在敌人时，暴击率和全伤害提升"
+      }
+    ],
+    "decompose": null,
+    "evolveFormula": {
+      "input": [],
+      "output": []
+    },
+    "skins": []
+  },
+  {
+    "type": "passiveSkill",
+    "uid": 49469,
+    "id": 0,
+    "title": "特殊Buff#LU_135_2",
+    "img": "0",
+    "desc": "特殊活动定制装备",
+    "rarity": 5,
+    "cost": 50,
+    "maxlv": 99,
+    "seriesId": 0,
+    "seriesText": "无",
+    "posterId": 0,
+    "posters": [],
+    "skills": [
+      {
+        "title": "[未知技能名]",
+        "damageType": "none",
+        "desc": "角色附近没有敌人时，攻击力和全伤害提升",
+        "alb": 0,
+        "maxLvDesc": "角色附近没有敌人时，攻击力和全伤害提升"
       }
     ],
     "decompose": null,
@@ -518783,6 +520522,448 @@
             "id": 50039,
             "img": "50039",
             "name": "天灯星璀·蓝花藤"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9480,
+              "img": "3272",
+              "name": "幻惑者的凝望",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9339,
+              "img": "1717",
+              "name": "悖心者的烙印",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9340,
+              "img": "1718",
+              "name": "遥远的金色回忆",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9687,
+              "img": "9687",
+              "name": "崩坏之羽",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9687,
+              "img": "9687",
+              "name": "崩坏之羽",
+              "num": 1
+            }
+          ]
+        }
+      ]
+    },
+    "skins": []
+  },
+  {
+    "type": "costume",
+    "uid": 50040,
+    "id": 50040,
+    "title": "肉堡站点的制服",
+    "img": "50040",
+    "desc": "",
+    "rarity": 5,
+    "cost": 15,
+    "maxlv": 50,
+    "seriesId": 11,
+    "seriesText": "角色",
+    "hpBase": 1900,
+    "hpAdd": 62.041,
+    "hpMaxLv": 4940,
+    "posterId": 1254,
+    "posters": [
+      {
+        "id": 1254,
+        "figure": "2254",
+        "type": 1,
+        "name": "德丽莎·战术肉堡王",
+        "desc": "在长空市美食节，德丽莎院长代表崩坏学园，担任女武神肉堡的临时店长。#n因为迦娜的刁难，她不得不抛下所有事务，进行了两周彻彻底底的厨艺复健。如今，她已经是一名厨艺过关、甚至有些杰出的料理人了。#n擅长的美食品类是汉堡，以及各种像汉堡的食物。",
+        "talklist": [
+          "能够拯救心爱之人的厨师，才能算得上真正的厨师！",
+          "汉堡自助，汉堡自助，肉肉虾虾都装进肚肚~",
+          "儿童套餐的精髓，就是汉堡上面插着的小旗子！",
+          "别看我这样，大场面我可见得多了，十层肉饼巨无霸汉堡的大场面，你也想见识一下吗？",
+          "这是客人您的定制套餐！汉堡肉夹汉堡肉！不要面包！"
+        ],
+        "height": "145cm",
+        "weight": "38公斤",
+        "threesize": "70/58/73",
+        "birthday": "3/28",
+        "hobby": "美食节"
+      }
+    ],
+    "skills": [
+      {
+        "title": "劲辣嫩牛堡",
+        "damageType": "none",
+        "desc": "提升20.4(+0.4每级/+2每破)%全伤害；进入关卡时获得10层#([雷电铭刻])；每获得20层#([雷电铭刻])，进入[满电]状态，提升20.4(+0.4每级/+2每破)%移速，增加51(+1每级/+10每破)%电属性伤害，持续15秒后退出[满电]状态",
+        "alb": 0,
+        "maxLvDesc": "提升40(60)%全伤害；进入关卡时获得10层#([雷电铭刻])；每获得20层#([雷电铭刻])，进入[满电]状态，提升40(60)%移速，增加100(200)%电属性伤害，持续15秒后退出[满电]状态",
+        "extra": [
+          {
+            "type": "affix",
+            "skill": {
+              "id": "9300006",
+              "title": "雷电铭刻",
+              "desc": "角色拥有时，增加100%电属性伤害"
+            }
+          }
+        ]
+      },
+      {
+        "title": "疯狂第四天",
+        "damageType": "light",
+        "desc": "处于[满电]状态时，每消耗2层#([雷电铭刻])，产生一道能在600码范围内不同目标间弹跳3次的闪电链，造成102(+2每级/+10每破)%手持武器攻击力伤害，并使敌人陷入麻痹状态，持续10秒，[满电]状态时不积蓄层数",
+        "alb": 0,
+        "maxLvDesc": "处于[满电]状态时，每消耗2层#([雷电铭刻])，产生一道能在600码范围内不同目标间弹跳3次的闪电链，造成200(300)%手持武器攻击力伤害，并使敌人陷入麻痹状态，持续10秒，[满电]状态时不积蓄层数",
+        "extra": [
+          {
+            "type": "affix",
+            "skill": {
+              "id": "9300006",
+              "title": "雷电铭刻",
+              "desc": "角色拥有时，增加100%电属性伤害"
+            }
+          }
+        ]
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 50040,
+        "title": "肉堡站点的制服",
+        "rarity": 5,
+        "img": "50040"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [
+        {
+          "id": 2390,
+          "input": {
+            "type": "equipment",
+            "id": 50040,
+            "img": "50040",
+            "name": "肉堡站点的制服"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 50041,
+            "img": "50041",
+            "name": "肉堡站点的制服"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ],
+      "output": []
+    },
+    "skins": []
+  },
+  {
+    "type": "costume",
+    "uid": 50041,
+    "id": 50041,
+    "title": "肉堡站点的制服",
+    "img": "50041",
+    "desc": "",
+    "rarity": 6,
+    "cost": 20,
+    "maxlv": 99,
+    "seriesId": 11,
+    "seriesText": "角色",
+    "hpBase": 4248,
+    "hpAdd": 39.245,
+    "hpMaxLv": 8094,
+    "posterId": 1254,
+    "posters": [
+      {
+        "id": 1254,
+        "figure": "2254",
+        "type": 1,
+        "name": "德丽莎·战术肉堡王",
+        "desc": "在长空市美食节，德丽莎院长代表崩坏学园，担任女武神肉堡的临时店长。#n因为迦娜的刁难，她不得不抛下所有事务，进行了两周彻彻底底的厨艺复健。如今，她已经是一名厨艺过关、甚至有些杰出的料理人了。#n擅长的美食品类是汉堡，以及各种像汉堡的食物。",
+        "talklist": [
+          "能够拯救心爱之人的厨师，才能算得上真正的厨师！",
+          "汉堡自助，汉堡自助，肉肉虾虾都装进肚肚~",
+          "儿童套餐的精髓，就是汉堡上面插着的小旗子！",
+          "别看我这样，大场面我可见得多了，十层肉饼巨无霸汉堡的大场面，你也想见识一下吗？",
+          "这是客人您的定制套餐！汉堡肉夹汉堡肉！不要面包！"
+        ],
+        "height": "145cm",
+        "weight": "38公斤",
+        "threesize": "70/58/73",
+        "birthday": "3/28",
+        "hobby": "美食节"
+      }
+    ],
+    "skills": [
+      {
+        "title": "劲辣嫩牛堡",
+        "damageType": "none",
+        "desc": "提升40.8(+0.4每级/+2每破)%全伤害；进入关卡时获得10层#([雷电铭刻])；每获得20层#([雷电铭刻])，进入[满电]状态，提升40.8(+0.4每级/+2每破)%移速，增加102(+1每级/+10每破)%电属性伤害，持续15秒后退出[满电]状态",
+        "alb": 0,
+        "maxLvDesc": "提升80(100)%全伤害；进入关卡时获得10层#([雷电铭刻])；每获得20层#([雷电铭刻])，进入[满电]状态，提升80(100)%移速，增加200(300)%电属性伤害，持续15秒后退出[满电]状态",
+        "extra": [
+          {
+            "type": "affix",
+            "skill": {
+              "id": "9300006",
+              "title": "雷电铭刻",
+              "desc": "角色拥有时，增加100%电属性伤害"
+            }
+          }
+        ]
+      },
+      {
+        "title": "疯狂第四天",
+        "damageType": "light",
+        "desc": "处于[满电]状态时，每消耗2层#([雷电铭刻])，产生一道能在600码范围内不同目标间弹跳3次的闪电链，造成204(+2每级/+10每破)%手持武器攻击力伤害，并使敌人陷入麻痹状态，持续10秒，[满电]状态时不积蓄层数",
+        "alb": 0,
+        "maxLvDesc": "处于[满电]状态时，每消耗2层#([雷电铭刻])，产生一道能在600码范围内不同目标间弹跳3次的闪电链，造成400(500)%手持武器攻击力伤害，并使敌人陷入麻痹状态，持续10秒，[满电]状态时不积蓄层数",
+        "extra": [
+          {
+            "type": "affix",
+            "skill": {
+              "id": "9300006",
+              "title": "雷电铭刻",
+              "desc": "角色拥有时，增加100%电属性伤害"
+            }
+          }
+        ]
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 50040,
+        "title": "肉堡站点的制服",
+        "rarity": 5,
+        "img": "50040"
+      }
+    },
+    "awakenFormula": [
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9649,
+        "img": "4458",
+        "name": "共鸣槲寄叶"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9648,
+        "img": "4457",
+        "name": "共鸣雪之音"
+      },
+      {
+        "type": "material",
+        "id": 9647,
+        "img": "4456",
+        "name": "共鸣莲叶心"
+      }
+    ],
+    "evolveFormula": {
+      "input": [],
+      "output": [
+        {
+          "id": 2390,
+          "input": {
+            "type": "equipment",
+            "id": 50040,
+            "img": "50040",
+            "name": "肉堡站点的制服"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 50041,
+            "img": "50041",
+            "name": "肉堡站点的制服"
+          },
+          "materials": [
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            },
+            {
+              "type": "material",
+              "id": 9686,
+              "img": "9686",
+              "name": "猫猫团子",
+              "num": 1
+            }
+          ]
+        }
+      ]
+    },
+    "skins": []
+  },
+  {
+    "type": "costume",
+    "uid": 50042,
+    "id": 50042,
+    "title": "灵姬美音天",
+    "img": "50042",
+    "desc": "",
+    "rarity": 7,
+    "cost": 35,
+    "maxlv": 99,
+    "seriesId": 28,
+    "seriesText": "印度",
+    "hpBase": 2660,
+    "hpAdd": 25.204,
+    "hpMaxLv": 5129,
+    "posterId": 0,
+    "posters": [],
+    "skills": [
+      {
+        "title": "妙音觉海心",
+        "damageType": "none",
+        "desc": "切换武器后，回复当前手持武器20%弹药，增加40.8(+0.4每级/+2每破)%暴击率，持续10秒，冷却1秒",
+        "alb": 0,
+        "maxLvDesc": "切换武器后，回复当前手持武器20%弹药，增加80(100)%暴击率，持续10秒，冷却1秒"
+      },
+      {
+        "title": "八臂莲华藏",
+        "damageType": "none",
+        "desc": "携带武器类型皆不相同或者皆相同时，增加100%常驻移速，40.8(+0.4每级/+2每破)%暴击伤害；手持武器残弹量大于50%时，提升40.8(+0.4每级/+2每破)%该武器攻击力",
+        "alb": 0,
+        "maxLvDesc": "携带武器类型皆不相同或者皆相同时，增加100%常驻移速，80(100)%暴击伤害；手持武器残弹量大于50%时，提升80(100)%该武器攻击力"
+      }
+    ],
+    "decompose": {
+      "on": true,
+      "dust": 1000,
+      "retrieve": {
+        "on": true,
+        "cost": 1060,
+        "uid": 1522,
+        "title": "妙音天女",
+        "rarity": 5,
+        "img": "4235"
+      }
+    },
+    "evolveFormula": {
+      "input": [],
+      "output": [
+        {
+          "id": 2391,
+          "input": {
+            "type": "equipment",
+            "id": 1523,
+            "img": "4236",
+            "name": "妙音天女"
+          },
+          "output": {
+            "type": "equipment",
+            "id": 50042,
+            "img": "50042",
+            "name": "灵姬美音天"
           },
           "materials": [
             {
